@@ -22,7 +22,7 @@
     "@astrojs/mdx": "^8.1.6",
     "@astrojs/partytown": "^2.1.9",
     "@astrojs/react": "^7.1.9",
-    "@astrojs/sitemap": "^3.7.5",
+    "@astrojs/sitemap": "^3.7.6",
     "@expressive-code/core": "^0.44.4",
     "@expressive-code/plugin-collapsible-sections": "^0.44.4",
     "@expressive-code/plugin-line-numbers": "^0.44.4",
@@ -53,7 +53,7 @@
     "satteri": "0.11.7",
     "sharp": "0.35.5",
     "tailwind-clip-path": "^1.0.0",
-    "tailwind-merge": "^3.7.0",
+    "tailwind-merge": "^3.7.1",
     "usehooks-ts": "^3.1.1",
     "zod": "^4.6.7"
   },
